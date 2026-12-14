@@ -424,16 +424,33 @@ async function deleteSession(ctx, sessionId) {
   }
 }
 
-/** One authenticated JSON route: admit, read the body, answer with the result. */
+/**
+ * One authenticated JSON route: read the body, answer with the result.
+ *
+ * The Web carrier authenticates before dispatch and hands the admitted peer to
+ * the handler (third argument). Older carriers call the handler with only
+ * `(req, res)`, so fall back to an explicit Connection admission there — and
+ * never let that fallback throw into the carrier, which answers 400.
+ */
 function route(ctx, operation) {
-  return async (req, res) => {
-    const admission = ctx.connection.admit(req)
-    if ('rejection' in admission) {
-      res.writeHead(admission.rejection)
-      res.end(admission.rejection === 401 ? 'unauthorized' : 'forbidden')
-      return
+  return async (req, res, peer) => {
+    let principal = peer?.principal
+    if (principal === undefined) {
+      try {
+        const admission = ctx.connection.admit(req)
+        if ('rejection' in admission) {
+          res.writeHead(admission.rejection)
+          res.end(admission.rejection === 401 ? 'unauthorized' : 'forbidden')
+          return
+        }
+        principal = admission.peer?.principal
+      } catch {
+        res.writeHead(500)
+        res.end('authentication unavailable')
+        return
+      }
     }
-    if (admission.peer.principal.kind !== 'owner') {
+    if (principal?.kind !== 'owner') {
       res.writeHead(403)
       res.end('forbidden')
       return

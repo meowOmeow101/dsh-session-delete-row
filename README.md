@@ -61,6 +61,7 @@ plugin_manager remove_bundle dsh-session-delete-row
 ## 兼容性
 
 - DSH `>= 0.2.0`（Web profile）。
+- **DSH `0.3.0-rc.1` 起 Web 载体在分发前完成认证**，并把已认证的 `peer` 作为 handler 的**第三个参数**传入（`responder.handler(req, res, peer)`）。本插件优先用这个 `peer` 判 `principal.kind === 'owner'`；只有 `peer` 缺失（0.2 载体）才回落到 `ctx.connection.admit(req)`，且该回落必须包 `try/catch` —— 0.3 的 `authenticate()` 收到裸 `IncomingMessage` 会抛错，载体把它转成 **HTTP 400**，前端只能落到"无法读取会话信息，仍可尝试删除。"/"删除会话失败。"两句兜底文案，日志里看不出原因。
 - 只用 Node 内置模块和 DSH 既有服务（`connection`、`webServer`、`sessionPersistence`、`workspaceRegistry`、`sessions`、`agents`），没有第三方运行时依赖。
 - 关闭内存 Session 依赖 `ctx.sessions` 的 store 条目（当前版本没有公开的 detach API）；升级后若该结构变化，删除会返回"稍后再试"，不会误删。若 `sessions.store` 不可用但运行时仍持有该会话，插件会拒绝删除（宁可不动）。
 
