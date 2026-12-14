@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-label="删除会话确认框界面示意（示例数据）">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f5f7fa"/><stop offset="1" stop-color="#e4eaf2"/>
+    </linearGradient>
+    <linearGradient id="side" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3f5f8"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#000000" flood-opacity="0.24"/>
+    </filter>
+    <style>
+      .ui{font-family:"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif}
+      .pill{font-size:16px;font-weight:600}
+      .small{font-size:15px;fill:#5b6472}
+      .note{font-size:15px;fill:#a76500}
+      .item{font-size:16px;fill:#20242c}
+    </style>
+  </defs>
+  <rect width="1440" height="900" fill="url(#bg)"/>
+  <rect x="0" y="0" width="330" height="900" fill="url(#side)"/>
+  <rect x="330" y="0" width="1" height="900" fill="#dce2ea"/>
+  <text x="30" y="54" class="ui" font-size="22" font-weight="700" fill="#111827">deepseek HARNESS</text>
+  <rect x="24" y="92" width="282" height="44" rx="12" fill="#fff" stroke="#d6dce6"/>
+  <text x="99" y="121" class="ui" font-size="17" fill="#28303d">＋ 新会话</text>
+  <text x="30" y="192" class="ui" font-size="17" fill="#394150">插件　自动化任务　更多</text>
+  <text x="30" y="264" class="ui" font-size="16" fill="#7a8494">工作区</text>
+  <text x="30" y="322" class="ui" font-size="17" fill="#1d4ed8">▱ Workspace</text>
+  <rect x="18" y="500" width="294" height="50" rx="12" fill="#eef1f6"/>
+  <text x="42" y="532" class="ui" font-size="17" fill="#3b4453">更新 DSH 插件适配新版本</text>
+  <text x="242" y="532" class="ui" font-size="13" fill="#8891a0">刚刚</text>
+  <rect x="1128" y="22" width="284" height="42" rx="21" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="1270" y="50" text-anchor="middle" class="ui" font-size="17" font-weight="600" fill="#475569">界面示意 · 示例数据</text>
+  <rect x="0" y="0" width="1440" height="900" fill="#000000" opacity="0.32"/>
+  <g filter="url(#shadow)">
+    <rect x="500" y="150" width="440" height="600" rx="14" fill="#ffffff" stroke="#e3e7ee"/>
+  </g>
+  <text x="520" y="204" class="ui" font-size="24" font-weight="700" fill="#111827">删除这个会话？</text>
+  <text x="520" y="244" class="ui" font-size="15" fill="#6b7280">“更新 DSH 插件适配新版本”及其本地会话记录将被永久删除，</text>
+  <text x="520" y="268" class="ui" font-size="15" fill="#6b7280">无法恢复。</text>
+  <text x="520" y="316" class="ui" font-size="15" fill="#6b7280">将同时删除 2 个子智能体会话</text>
+  <text x="780" y="316" class="ui" font-size="15" fill="#6b7280">本地日志约 12.4 MB</text>
+  <text x="520" y="354" class="ui note">该会话仍在应用中打开，删除前会先关闭它。</text>
+  <text x="520" y="382" class="ui note">该会话正在运行，删除前会先停止它的工作。</text>
+  <text x="520" y="426" class="ui" font-size="15" font-weight="600" fill="#374151">将被停止的工作</text>
+  <text x="520" y="458" class="ui item">•　当前这一轮对话</text>
+  <text x="520" y="488" class="ui item">•　2 个子代理</text>
+  <text x="520" y="518" class="ui item">•　1 个后台任务</text>
+  <text x="520" y="548" class="ui item">•　2 个定时任务</text>
+  <rect x="716" y="660" width="92" height="40" rx="9" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="762" y="686" text-anchor="middle" class="ui" font-size="17" fill="#111827">取消</text>
+  <rect x="820" y="660" width="100" height="40" rx="9" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="870" y="686" text-anchor="middle" class="ui" font-size="17" fill="#c62828">删除</text>
+  <text x="720" y="820" text-anchor="middle" class="ui" font-size="17" fill="#64748b">界面示意，示例数据 · 实际界面以当前版本为准</text>
+</svg>
