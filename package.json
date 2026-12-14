@@ -1,6 +1,6 @@
 {
   "name": "dsh-session-delete-row",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "description": "DeepSeek Harness (DSH) plugin: a sidebar session-row delete button that permanently removes the session, its subagent sessions, logs, and caches.",
