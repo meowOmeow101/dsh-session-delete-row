@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "description": "DeepSeek Harness (DSH) plugin: a sidebar session-row delete button that permanently removes the session, its subagent sessions, logs, and caches.",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "author": "meowOmeow101",
   "repository": {
     "type": "git",

@@ -8,7 +8,7 @@
 会话本体、子智能体会话、日志目录、投影缓存和工作区记账会一起清掉。
 
 [![GitHub release](https://img.shields.io/github/v/release/meowOmeow101/dsh-session-delete-row?label=release)](https://github.com/meowOmeow101/dsh-session-delete-row/releases)
-[![License: MIT](https://img.shields.io/github/license/meowOmeow101/dsh-session-delete-row)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 ![DSH](https://img.shields.io/badge/DSH-0.2%2B%20%7C%200.3.0--rc.2-1f6feb)
 
 > **注意：删除不可恢复，没有回收站。** 确认框会在删除前展示影响范围与将停止的工作。
@@ -104,4 +104,4 @@ plugin_manager remove_bundle dsh-session-delete-row
 
 ## License
 
-MIT
+本项目自有代码采用 [MITNC-1.0](LICENSE)（MIT + NO CLAUDE License，source-available，非 OSI 开源许可）。此前已发布的版本仍按原 MIT 许可授权。
